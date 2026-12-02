@@ -1,16 +1,47 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**clxtch-dev/clxtch-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# clxtch.dev
 
-Here are some ideas to get you started:
+**Software Development · Systems · Game Modding**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Working on desktop applications, automation, web development and game modding projects.
+
+[GitHub](https://github.com/clxtch-dev)
+
+</div>
+
+---
+
+### Programming Languages
+
+[![Languages](https://skillicons.dev/icons?i=cpp,c,python,cs,java,js,ts,react,html,css,lua)](https://skillicons.dev)
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,cmake,docker,linux,windows)](https://skillicons.dev)
+
+### Areas of interest
+
+- Windows desktop application development
+- C and C++ programming
+- Python scripting and automation
+- React and TypeScript development
+- Java development
+- DayZ modding and Enforce Script
+- Game server tools and administration
+
+### Projects
+
+| Project | Description |
+|---|---|
+| System Cleaner | Windows maintenance and cleaning utility |
+| PC Control Suite | PC monitoring and management tools |
+| DayZ Mod Tools | Tools for DayZ mod development |
+| Developer Tools | Personal software and automation projects |
+
+
+<div align="center">
+
+*Building and learning through practical projects.*
+
+© clxtch.dev
+
+</div>
